@@ -38,6 +38,7 @@ p.footertext{
     height: 20%;
     width: 20%;
     padding-bottom: 5px;
+    display: flex;
 }
 
 #WeeklyCarText{
@@ -79,4 +80,12 @@ ul li a {
 
 ul li a:hover {
   background-color: #d4d4d4;
+}
+
+@media (min-width: 600px) {
+  .header {grid-area: 1 / span 6;}
+  .nav {grid-area: 2 / span 1;}
+  #WeeklyCarText {grid-area: 2 / span 4;}
+  #CarOfTheWeek {grid-area: 2 / span 4;}
+  .footer {grid-area: 3 / span 6;}
 }

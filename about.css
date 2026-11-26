@@ -6,6 +6,13 @@ h1{
     font-size: 30px ;
 }
 
+img#profile{
+    border: 5px solid black;
+    display: flex;
+    height: 30%;
+    width: 30%;
+}
+
 a:hover {
     color: #6e128c;
 }
@@ -51,3 +58,9 @@ ul li a:hover {
   background-color: #d4d4d4;
 }
 
+footer{
+    border-style: solid;
+    text-align: center;
+    background-color: rgb(230, 227, 227);
+    background-image: linear-gradient(to bottom right, rgb(181, 184, 188),  rgb(227, 66, 52));
+}
