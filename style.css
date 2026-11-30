@@ -45,41 +45,51 @@ p.footertext{
     font-size: 25px;
 }
 
-nav{
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
-    overflow: hidden;
-    background-color:  rgb(227, 66, 52);
-    width: auto;
+a:link{
+    color:white;
+}
+ 
+a:visited{
+    color:#7b13ab
 }
 
 nav {
-    border-bottom: black;
-    padding-bottom: 0;
-    display: flex;
-    justify-content: space-evenly;
-    align-items: center;
-    min-height: 64px;
-    padding: 12px;
     position: sticky;
     top: 0;
     z-index: 1000;
-    overflow: hidden;
+}
+
+ul {
+    position: sticky;
+    top: 0;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #E34234;
+    display: flex;
+}
+
+ul li {
+    float: left;
 }
 
 ul li a {
   display: block;
-  color: black;
-  text-align: left;
+  color: white;
   padding: 14px 16px;
   text-decoration: none;
-  text-overflow: hidden; 
-  position: left;
 }
 
 ul li a:hover {
-  background-color: #d4d4d4;
+  background-color: #111111;
+}
+
+ul li a.active {
+    background-color: #e6cb1e;
+}
+
+a.active:hover {
+    background-color:#962920;
 }
 
 @media (min-width: 600px) {
