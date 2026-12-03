@@ -1,3 +1,9 @@
+header{
+    font-size: 32px;
+    padding-bottom: 10px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
 h1{
     color:black;
     z-index: 1;
@@ -98,4 +104,21 @@ a.active:hover {
   #WeeklyCarText {grid-area: 2 / span 4;}
   #CarOfTheWeek {grid-area: 2 / span 4;}
   .footer {grid-area: 3 / span 6;}
+}
+
+form{
+    text-align: center;
+}
+
+.contact{
+    text-align: center;
+}
+
+#firstName{
+    overflow: hidden;
+}
+
+#backform{
+    border-style:solid;
+    background-color: lightgrey;
 }

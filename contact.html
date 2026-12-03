@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Contact us!</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <b> <u> Wheels On Fire </u> </b>
+    </header>
+
+    <nav>
+        <ul>
+            <li> <a class="active" href="index.html"> Home </a></li>
+            <li> <a href="about.html"> About us!</a></li>
+            <li> <a href="browsing.html"> Browse Cars </a></li>
+            <li> <a href="contact.html"> Contact us! </a></li>
+        </ul>
+    </nav>
+    <br>
+
+    <div id="backform">
+    <h1 class="contact"><u> Contact Form </u></h1>
+
+    <form name="Form" onsubmit="FormVal()">
+        <p class="Subtitle"><b> First Name: </b></p>
+        <br>
+        <input  id="firstName" 
+                type="text" 
+                placeholder="Please input your first name" 
+                size="50" 
+                required
+                >
+        <br>
+        <br>
+        <p class="Subtitle"><b> Last Name: </b></p>
+        <br>
+        <input  id="secondName" 
+                type="text" 
+                placeholder="Please input your surname" 
+                size="50" 
+                required
+                >
+        <br>
+        <br>
+        <p class="Subtitle"><b> Email Address: </b></p>
+        <br>
+        <input  id="Email"
+                type="email"
+                placeholder="Please enter your email address"
+                size="50"
+                required
+                >
+        <br>
+        <br>
+        <p class="Subtitle"><b> Reason for Inquiry: </b></p>
+        <br>
+        <select required>
+        <option value="General"> General </option>
+        <option value="Feedback"> Feedback </option>
+        <option value="Technical Support"> Technical Support </option>
+        </select>
+        <br>
+        <br>
+        <p class="Subtitle"><b> Type your Inquiry Here</b></p>
+        <br>
+        <textarea
+            id="message"
+            name="message"
+            rows="10"
+            cols="50"
+            placeholder="Enter Your Inquiry Here"
+            required>
+
+        </textarea>
+        <br>
+        <br>
+        <input type="submit">
+        <br>
+        <br>
+    </form>
+    </div>
+
+    <br>
+    <footer>
+        <p> <i> Photo by Felipe Simo on Unsplash </i></p>
+        <p class="footertext"> Website Designer: Andrew Kiernan </p>
+        <p class="footertext"> &copy; 2026 <WheelsOnFire class="ltd"></WheelsOnFire> All rights reserved.</p>
+        <p class="footertext"> Follow us on social media: <a href="https://instagram.com"> Instagram</a> | <a href="https://youtube.com"> Youtube</a> | <a href="https://x.com"> X</a> </p>
+        <a></a>
+    </footer>
+    <script>
+        function validateForm() {
+        event.preventDefault();   // Stop page reload
+        let firstName = document.forms["Form"]["firstName"].value;
+        if (firstName == "") {
+            alert("Name must be filled out");
+            return;
+        }
+
+    console.log(x);
+    }
+    </script>
+</body>
+</html>

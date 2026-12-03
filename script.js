@@ -21,3 +21,16 @@ profile.addEventListener("mouseenter", function() {
 profile.addEventListener("mouseleave", function() {
     profile.style.transform = "scale(1)";
 });
+
+/*
+function validateForm() {
+ event.preventDefault();   // Stop page reload
+ let firstName = document.forms["Form"]["firstName"].value;
+  if (firstName == "") {
+    alert("Name must be filled out");
+    return;
+  }
+
+  console.log(x);
+}
+*/
